@@ -1,0 +1,107 @@
+﻿@model IEnumerable<Reorientationn.Models.ChanceReo>
+
+@{
+    ViewData["Title"] = "Mes scores de réorientation";
+    var userRole = Context.Session.GetString("UserRole");
+    int? parcoursActif = ViewBag.ParcoursActifId as int?;
+    float fg = ViewBag.FGEtudiant != null ? (float)ViewBag.FGEtudiant : 0f;
+}
+
+<h1>@(userRole == "Etudiant" ? "🎯 Mes scores de réorientation" : "📊 Scores des étudiants")</h1>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show">
+        @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show">
+        @TempData["Error"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+@if (parcoursActif.HasValue)
+{
+    var cibleReo = Model.FirstOrDefault(c => c.ParcoursId == parcoursActif.Value);
+    if (cibleReo != null)
+    {
+        bool bonusSaisi = cibleReo.PlusParcours != 0;
+
+        <div class="card border-primary mb-4 shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">@cibleReo.Parcours?.Intitule</h5>
+            </div>
+            <div class="card-body">
+
+                @if (!string.IsNullOrWhiteSpace(ViewBag.FormulaScore as string))
+                {
+                    <div class="alert alert-info mb-3">
+                        <strong>📋 Formule de calcul :</strong><br />
+                        <span style="white-space: pre-line;">@ViewBag.FormulaScore</span>
+                    </div>
+                }
+
+                <div class="row mb-3 text-center">
+                    <div class="@(bonusSaisi ? "col-md-4" : "col-md-12")">
+                        <div class="text-muted small">FG (somme pondérée)</div>
+                        <div class="fs-4 fw-bold text-primary">@fg.ToString("F2")</div>
+                    </div>
+
+                    @if (bonusSaisi)
+                    {
+                        <div class="col-md-4">
+                            <div class="text-muted small">Bonus (PlusParcours)</div>
+                            <div class="fs-4 fw-bold text-warning">
+                                @cibleReo.PlusParcours.ToString("F2")
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-muted small">ScoreParcours (FG + Bonus)</div>
+                            <div class="fs-4 fw-bold @(cibleReo.ScoreParcours >= 10 ? "text-success" : "text-danger")">
+                                @cibleReo.ScoreParcours.ToString("F2")
+                            </div>
+                        </div>
+                    }
+                </div>
+
+                @if (userRole == "Etudiant")
+                {
+                    <hr />
+                    <form asp-controller="ChanceReos" asp-action="SaisirPlusParcours" method="post"
+                          class="d-flex align-items-end gap-3 flex-wrap">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="chanceReoId" value="@cibleReo.Id" />
+                        <div>
+                            <label class="form-label fw-bold">Bonus (PlusParcours)</label>
+                            <input type="text"
+                                   name="plusParcoursStr"
+                                   value="@(bonusSaisi ? cibleReo.PlusParcours.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) : "")"
+                                   class="form-control"
+                                   style="width:160px;"
+                                   placeholder="note bonus *coeff" />
+                        </div>
+                        <div>
+                            <button type="submit" class="btn btn-primary">
+                                💾 Enregistrer et calculer
+                            </button>
+                        </div>
+                    </form>
+                }
+            </div>
+        </div>
+    }
+}
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info text-center">
+        <p>Aucun score calculé pour le moment.</p>
+        <a asp-controller="Parcours" asp-action="Index" class="btn btn-primary">
+            📊 Aller calculer mes scores
+        </a>
+    </div>
+}

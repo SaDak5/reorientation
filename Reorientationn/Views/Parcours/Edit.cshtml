@@ -1,0 +1,69 @@
+﻿@model Reorientationn.Models.Parcours
+
+@{
+    ViewData["Title"] = "Modifier le Parcours";
+    var tousLesCours = ViewBag.TousCours as List<Reorientationn.Models.Cours> ?? new List<Reorientationn.Models.Cours>();
+    var coursSelectionnes = ViewBag.CoursSelectionnes as List<int> ?? new List<int>();
+}
+
+<h2>Modifier le Parcours</h2>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+
+    <!-- Intitulé -->
+    <div class="mb-3">
+        <label class="form-label fw-bold">Intitulé</label>
+        <input asp-for="Intitule" class="form-control" placeholder="Ex : Licence Informatique" />
+        <span asp-validation-for="Intitule" class="text-danger"></span>
+    </div>
+
+    <!-- Description -->
+    <div class="mb-3">
+        <label class="form-label fw-bold">Description</label>
+        <textarea asp-for="Description" class="form-control" rows="3"
+                  placeholder="Présentation générale du parcours..."></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <!-- FormulaScore -->
+    <div class="mb-4">
+        <label class="form-label fw-bold">
+            📋 Description de la formule de score
+            <small class="text-muted fw-normal">(visible par l'étudiant)</small>
+        </label>
+        <textarea asp-for="FormulaScore" class="form-control" rows="4"
+                  placeholder="Ex : ScoreParcours = FG + bonus activités parascolaires"></textarea>
+        <span asp-validation-for="FormulaScore" class="text-danger"></span>
+    </div>
+
+    <!-- Cours associés -->
+    <div class="mb-4">
+        <label class="form-label fw-bold">Cours associés</label>
+        <select name="coursSelectionnes" class="form-select" multiple>
+            @foreach (var cours in tousLesCours)
+            {
+                if (coursSelectionnes.Contains(cours.Id))
+                {
+                    <option value="@cours.Id" selected>@cours.Titre</option>
+                }
+                else
+                {
+                    <option value="@cours.Id">@cours.Titre</option>
+                }
+            }
+        </select>
+        <div class="form-text text-muted">Maintenez CTRL pour sélectionner plusieurs cours.</div>
+    </div>
+
+    <!-- Boutons -->
+    <button type="submit" class="btn btn-primary btn-lg mt-2">✅ Enregistrer les modifications</button>
+    <a asp-action="Index" class="btn btn-secondary btn-lg mt-2 ms-2">Annuler</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

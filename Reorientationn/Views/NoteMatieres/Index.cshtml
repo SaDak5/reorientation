@@ -1,0 +1,115 @@
+﻿@model IEnumerable<Reorientationn.Models.NoteMatiere>
+@{
+    ViewData["Title"] = "Gestion des Notes";
+    var userRole = Context.Session.GetString("UserRole");
+    var userId = Context.Session.GetInt32("UserId");
+
+    float fg = ViewBag.FG != null ? (float)ViewBag.FG : 0f;
+}
+
+<h1>Gestion des Notes</h1>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show">
+        @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+@if (userRole == "Etudiant")
+{
+    <div class="alert alert-info">
+        <strong>📊 Total des points (FG) : @fg.ToString("F2")</strong>
+    </div>
+}
+
+@if (userRole == "Etudiant")
+{
+    <div class="alert alert-info">
+        <strong>📚 Mes notes</strong> — Gérez vos notes par matière
+    </div>
+    <p>
+        <a asp-action="Create" class="btn btn-primary">+ Ajouter une note</a>
+       
+    </p>
+}
+else
+{
+    <p>
+        <a asp-action="Create" class="btn btn-primary">+ Nouvelle note</a>
+    </p>
+}
+
+<div class="mb-3">
+    <input type="text" id="searchInput" class="form-control"
+           placeholder="Rechercher par matière ou étudiant..."
+           style="width:300px;" />
+</div>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Étudiant</th>
+            <th>Matière</th>
+            <th>Note /20</th>
+            <th>Coefficient</th>
+            <th>Note pondérée</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="notesTable">
+        @foreach (var item in Model)
+        {
+            var notePondere = item.Note * item.Coefficient;
+            <tr data-search="@($"{item.Etudiant?.Nom} {item.Etudiant?.Prenom} {item.NomMatiere}").ToLower()">
+                <td>
+                    @if (item.Etudiant != null)
+                    {
+                        @($"{item.Etudiant.Prenom} {item.Etudiant.Nom}")
+                    }
+                    else
+                    {
+                        <span class="text-muted">N/A</span>
+                    }
+                </td>
+                <td>@item.NomMatiere</td>
+                <td>
+                    <span class="badge @(item.Note >= 10 ? "bg-success" : "bg-danger")">
+                        @item.Note.ToString("F2")
+                    </span>
+                </td>
+                <td>@item.Coefficient.ToString("F2")</td>
+                <td>@notePondere.ToString("F2")</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Détails</a>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Modifier</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Supprimer</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        Aucune note trouvée.
+        @if (userRole == "Etudiant")
+        {
+            <a asp-action="Create">Ajoutez votre première note</a>
+        }
+    </div>
+}
+
+@section Scripts {
+    <script>
+        document.getElementById('searchInput').addEventListener('keyup', function () {
+            var searchText = this.value.toLowerCase();
+            document.querySelectorAll('#notesTable tr').forEach(function (row) {
+                var data = row.getAttribute('data-search') || '';
+                row.style.display = data.indexOf(searchText) > -1 ? '' : 'none';
+            });
+        });
+    </script>
+}

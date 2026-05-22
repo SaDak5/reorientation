@@ -1,0 +1,120 @@
+﻿@{
+    ViewData["Title"] = "Accueil";
+}
+
+<style>
+    .hero {
+        background: linear-gradient(135deg, #1e293b, #0f172a);
+        color: white;
+        padding: 60px 20px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+    }
+
+        .hero h1 {
+            font-weight: bold;
+        }
+
+    .card-custom {
+        border: none;
+        border-radius: 15px;
+        transition: 0.3s;
+    }
+
+        .card-custom:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+    .icon-box {
+        font-size: 30px;
+        margin-bottom: 10px;
+        color: #0d6efd;
+    }
+
+    /* 🔥 Nouvelle section citation */
+    .quote {
+        font-size: 1.8rem;
+        font-weight: bold;
+        text-align: center;
+        margin: 40px 0;
+        color: #1e293b;
+    }
+</style>
+
+<div class="container">
+
+    <!-- HERO SECTION -->
+    <div class="hero text-center">
+        <h1 class="display-5">🎓 Orientation intelligente après le Bac</h1>
+        <p class="lead mt-3">
+            Calculez votre <strong>moyenne</strong>, optimisez votre <strong>score</strong>
+            et trouvez le <strong>parcours idéal</strong> grâce à une <strong>formule intelligente</strong>.
+        </p>
+        <a class="btn btn-light mt-3 px-4" asp-controller="Parcours" asp-action="Index">
+            Explorer les parcours
+        </a>
+    </div>
+
+    <!-- ⭐ PHRASE AJOUTÉE -->
+    <div class="quote">
+        Votre score ne définit pas vos limites, il guide votre réussite.
+    </div>
+
+    <!-- FEATURES -->
+    <div class="row text-center">
+
+        <div class="col-md-3 mb-4">
+            <div class="card card-custom p-3 shadow-sm">
+                <div class="icon-box">🎓</div>
+                <h5>Parcours</h5>
+                <p class="text-muted">
+                    Découvrez les matières universitaires associées à chaque parcours
+                    pour mieux orienter votre choix académique.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card card-custom p-3 shadow-sm">
+                <div class="icon-box">📈</div>
+                <h5>Score&FG</h5>
+                <p class="text-muted">
+                    Obtenez un score basé sur vos notes et coefficients.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card card-custom p-3 shadow-sm">
+                <div class="icon-box">🧮</div>
+                <h5>Formule optimisée</h5>
+                <p class="text-muted">
+                    Une formule avancée pour déterminer vos chances d’orientation.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card card-custom p-3 shadow-sm">
+                <div class="icon-box">🎯</div>
+                <h5>Orientation ciblée</h5>
+                <p class="text-muted">
+                    Trouvez le parcours adapté à votre profil et vos résultats.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- INFO SECTION -->
+    <div class="text-center mt-4">
+        <h4>💡 Pourquoi utiliser notre plateforme ?</h4>
+        <p class="text-muted">
+            Après le bac, choisir le bon parcours est crucial. Notre système combine
+            vos notes, vos coefficients et une formule intelligente pour vous proposer
+            la meilleure orientation possible.
+        </p>
+    </div>
+
+</div>

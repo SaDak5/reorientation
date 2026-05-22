@@ -1,0 +1,79 @@
+﻿@model Reorientationn.Models.NoteMatiere
+
+@{
+    ViewData["Title"] = "Détails de la note";
+    var notePondere = Model.Note * Model.Coefficient;
+}
+
+<h1>Détails de la note</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <dl class="row">
+            <dt class="col-sm-4">Étudiant</dt>
+            <dd class="col-sm-8">
+                @if (Model.Etudiant != null)
+                {
+                    @($"{Model.Etudiant.Prenom} {Model.Etudiant.Nom}")
+                    <br />
+                    <small class="text-muted">Bac : @Model.Etudiant.Section</small>
+                }
+            </dd>
+
+            <dt class="col-sm-4">Matière</dt>
+            <dd class="col-sm-8">@Model.NomMatiere</dd>
+
+            <dt class="col-sm-4">Note /20</dt>
+            <dd class="col-sm-8">
+                <span class="badge @(Model.Note >= 10 ? "bg-success" : "bg-danger") fs-6">
+                    @Model.Note.ToString("F2")
+                </span>
+            </dd>
+
+            <dt class="col-sm-4">Coefficient</dt>
+            <dd class="col-sm-8">@Model.Coefficient.ToString("F2")</dd>
+
+            <dt class="col-sm-4">Note pondérée</dt>
+            <dd class="col-sm-8">
+                <strong>@notePondere.ToString("F2")</strong>
+                <small class="text-muted"> (Note × Coefficient)</small>
+            </dd>
+        </dl>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header @(Model.Note >= 10 ? "bg-success" : "bg-danger") text-white">
+                <h5 class="mb-0">Analyse</h5>
+            </div>
+            <div class="card-body">
+                @if (Model.Note >= 16)
+                {
+                    <p>🎉 Excellent ! Vous maîtrisez parfaitement cette matière.</p>
+                }
+                else if (Model.Note >= 14)
+                {
+                    <p>👍 Très bien ! Continuez sur cette lancée.</p>
+                }
+                else if (Model.Note >= 12)
+                {
+                    <p>📚 Bien ! Quelques efforts supplémentaires et ce sera parfait.</p>
+                }
+                else if (Model.Note >= 10)
+                {
+                    <p>📖 Passable. Vous pouvez améliorer cette note.</p>
+                }
+                else
+                {
+                    <p>⚠️ Insuffisant. N'hésitez pas à demander de l'aide.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-3">
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Modifier</a>
+    <a asp-action="Index" class="btn btn-secondary">Retour à la liste</a>
+</div>

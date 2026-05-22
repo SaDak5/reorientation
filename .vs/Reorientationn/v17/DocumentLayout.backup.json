@@ -1,0 +1,1048 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\cours\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\cours\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\cours\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\cours\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\courscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\courscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\chancereoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\chancereoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\parcourscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\parcourscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\bachelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\bachelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\matierebachelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\matierebachelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\notematiere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\notematiere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\chancereos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\chancereos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\chancereo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\chancereo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\notematierescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\notematierescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\etudiantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\etudiantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\parcours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\parcours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\utilisateurscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\utilisateurscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\parcours\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\parcours\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\parcours\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\parcours\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\parcours\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\parcours\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\parcours\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\parcours\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\enseignant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\enseignant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\utilisateurs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\utilisateurs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\utilisateurs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\utilisateurs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\etudiants\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\etudiants\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\signupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\signupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\notematieres\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\notematieres\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\cours\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\cours\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\notematieres\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\notematieres\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\cours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\cours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\migrations\\20260416183416_addscoretochancereo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\migrations\\20260416183416_addscoretochancereo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\coursparcourscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\coursparcourscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\controllers\\enseignantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\controllers\\enseignantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\coursparcours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\coursparcours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mghir\\AppData\\Local\\Temp\\z0nkpnwr..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\enseignants\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\enseignants\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\enseignants\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\enseignants\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\enseignants\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\enseignants\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\enseignants\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\enseignants\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mghir\\AppData\\Local\\Temp\\pw4bsx4o..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\reorientationn.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\reorientationn.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\cours\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\cours\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\cours\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\cours\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\coursparcours\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\coursparcours\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\coursparcours\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\coursparcours\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\coursparcours\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\coursparcours\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\migrations\\20260412215641_modifiertablecours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\migrations\\20260412215641_modifiertablecours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\migrations\\20260412163202_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\migrations\\20260412163202_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|c:\\users\\mghir\\source\\repos\\reorientationn\\reorientationn\\migrations\\20260416153429_addfgtoetudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C05E38-5511-45A2-BFD4-E3F25B867883}|Reorientationn\\Reorientationn.csproj|solutionrelative:reorientationn\\migrations\\20260416153429_addfgtoetudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAApwLgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:47:49.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Cours\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Edit.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Cours\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T22:01:01.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Program.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Program.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Program.cs",
+              "RelativeToolTip": "Reorientationn\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:15:48.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Utilisateur.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\Utilisateur.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:07:58.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\appsettings.json",
+              "RelativeDocumentMoniker": "Reorientationn\\appsettings.json",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\appsettings.json",
+              "RelativeToolTip": "Reorientationn\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T16:15:51.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Create.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Cours\\Create.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Create.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Cours\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T22:01:12.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CoursController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\CoursController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\CoursController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\CoursController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\CoursController.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAgwP4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T21:58:02.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChanceReosController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\ChanceReosController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\ChanceReosController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\ChanceReosController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\ChanceReosController.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAYwPYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:46:32.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ParcoursController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\ParcoursController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\ParcoursController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\ParcoursController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\ParcoursController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAYwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:43:59.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BacHelper.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\BacHelper.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\BacHelper.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\BacHelper.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\BacHelper.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwGMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T16:04:25.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MatiereBacHelper.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\MatiereBacHelper.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\MatiereBacHelper.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\MatiereBacHelper.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\MatiereBacHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T16:04:13.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NoteMatiere.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\NoteMatiere.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\NoteMatiere.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\NoteMatiere.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\NoteMatiere.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:11:28.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:16:38.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAH0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T16:33:54.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\ChanceReos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\ChanceReos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\ChanceReos\\Index.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\ChanceReos\\Index.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAApwE0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T18:29:01.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChanceReo.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\ChanceReo.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\ChanceReo.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\ChanceReo.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\ChanceReo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:11:03.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NoteMatieresController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\NoteMatieresController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\NoteMatieresController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\NoteMatieresController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\NoteMatieresController.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAkwKcBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:46:00.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EtudiantsController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\EtudiantsController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\EtudiantsController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\EtudiantsController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\EtudiantsController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAQwKcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:43:33.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Etudiant.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Etudiant.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\Etudiant.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Etudiant.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\Etudiant.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:09:06.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Parcours.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Parcours.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\Parcours.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Parcours.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\Parcours.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:10:32.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UtilisateursController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\UtilisateursController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\UtilisateursController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\UtilisateursController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\UtilisateursController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAQwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:42:22.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Parcours\\Create.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Parcours\\Create.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Parcours\\Create.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Parcours\\Create.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T17:02:13.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Parcours\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Parcours\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Parcours\\Edit.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Parcours\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T17:02:22.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAJgAAAAAAAAAAAApwKQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T15:35:38.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Parcours\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Parcours\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Parcours\\Delete.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Parcours\\Delete.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T17:19:44.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Parcours\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Parcours\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Parcours\\Index.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Parcours\\Index.cshtml",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAgwI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T17:02:29.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAIwEEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T08:41:25.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Enseignant.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Enseignant.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\Enseignant.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Enseignant.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\Enseignant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:10:07.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T15:11:20.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T15:10:53.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Utilisateurs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Utilisateurs\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Utilisateurs\\Index.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Utilisateurs\\Index.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T16:33:30.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Etudiants\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Etudiants\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Etudiants\\Edit.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Etudiants\\Edit.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAADwvzsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T15:50:08.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Utilisateurs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Utilisateurs\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Utilisateurs\\Edit.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Utilisateurs\\Edit.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T16:12:20.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SignUpViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\SignUpViewModel.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\SignUpViewModel.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\SignUpViewModel.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\SignUpViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:48:38.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\NoteMatieres\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\NoteMatieres\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\NoteMatieres\\Index.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\NoteMatieres\\Index.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T16:09:30.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T16:33:46.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Details.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Cours\\Details.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Details.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Cours\\Details.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvycAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T22:26:04.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\NoteMatieres\\Details.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\NoteMatieres\\Details.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\NoteMatieres\\Details.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\NoteMatieres\\Details.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T13:45:12.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20260416183416_AddScoreToChanceReo.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Migrations\\20260416183416_AddScoreToChanceReo.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Migrations\\20260416183416_AddScoreToChanceReo.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Migrations\\20260416183416_AddScoreToChanceReo.cs",
+              "RelativeToolTip": "Reorientationn\\Migrations\\20260416183416_AddScoreToChanceReo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T18:34:16.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Cours.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Cours.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\Cours.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\Cours.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\Cours.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:10:23.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:51:34.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:56:17.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CoursParcoursController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\CoursParcoursController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\CoursParcoursController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\CoursParcoursController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\CoursParcoursController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAkwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:45:30.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EnseignantsController.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\EnseignantsController.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Controllers\\EnseignantsController.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Controllers\\EnseignantsController.cs",
+              "RelativeToolTip": "Reorientationn\\Controllers\\EnseignantsController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAkwKcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:42:58.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CoursParcours.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\CoursParcours.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\CoursParcours.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\CoursParcours.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\CoursParcours.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:10:42.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "z0nkpnwr..sql",
+              "DocumentMoniker": "C:\\Users\\mghir\\AppData\\Local\\Temp\\z0nkpnwr..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\z0nkpnwr..sql",
+              "ToolTip": "C:\\Users\\mghir\\AppData\\Local\\Temp\\z0nkpnwr..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\z0nkpnwr..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-16T15:23:53.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "20260416153429_AddFgToEtudiant.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Migrations\\20260416153429_AddFgToEtudiant.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Migrations\\20260416153429_AddFgToEtudiant.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Migrations\\20260416153429_AddFgToEtudiant.cs",
+              "RelativeToolTip": "Reorientationn\\Migrations\\20260416153429_AddFgToEtudiant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:34:30.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Enseignants\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Enseignants\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Enseignants\\Edit.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Enseignants\\Edit.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAcwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T15:12:17.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Enseignants\\Create.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Enseignants\\Create.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Enseignants\\Create.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Enseignants\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T15:11:36.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Enseignants\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Enseignants\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Enseignants\\Index.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Enseignants\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAswEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T15:11:39.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Enseignants\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Enseignants\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Enseignants\\Delete.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Enseignants\\Delete.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T15:12:06.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "pw4bsx4o..sql",
+              "DocumentMoniker": "C:\\Users\\mghir\\AppData\\Local\\Temp\\pw4bsx4o..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\pw4bsx4o..sql",
+              "ToolTip": "C:\\Users\\mghir\\AppData\\Local\\Temp\\pw4bsx4o..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\pw4bsx4o..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-16T15:00:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Reorientationn.csproj",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Reorientationn.csproj",
+              "RelativeDocumentMoniker": "Reorientationn\\Reorientationn.csproj",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Reorientationn.csproj",
+              "RelativeToolTip": "Reorientationn\\Reorientationn.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-16T14:46:40.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Cours\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Index.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Cours\\Index.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvzEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T22:00:49.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Cours\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Cours\\Delete.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Cours\\Delete.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwCYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T22:22:45.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\CoursParcours\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\CoursParcours\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\CoursParcours\\Edit.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\CoursParcours\\Edit.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T21:59:32.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\CoursParcours\\Create.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\CoursParcours\\Create.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\CoursParcours\\Create.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\CoursParcours\\Create.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T21:59:48.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\CoursParcours\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\CoursParcours\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\CoursParcours\\Index.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\CoursParcours\\Index.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T21:45:38.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20260412215641_ModifierTableCours.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Migrations\\20260412215641_ModifierTableCours.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Migrations\\20260412215641_ModifierTableCours.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Migrations\\20260412215641_ModifierTableCours.cs",
+              "RelativeToolTip": "Reorientationn\\Migrations\\20260412215641_ModifierTableCours.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T21:56:42.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Reorientationn\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Reorientationn\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T16:33:48.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20260412163202_firstMigration.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Migrations\\20260412163202_firstMigration.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Migrations\\20260412163202_firstMigration.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Migrations\\20260412163202_firstMigration.cs",
+              "RelativeToolTip": "Reorientationn\\Migrations\\20260412163202_firstMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:32:02.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Reorientationn\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\mghir\\source\\repos\\Reorientationn\\Reorientationn\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Reorientationn\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:08:44.824Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

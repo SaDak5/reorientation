@@ -1,0 +1,39 @@
+﻿@model Reorientationn.Models.Cours
+
+@{
+    ViewData["Title"] = "Supprimer le Cours";
+}
+
+<h1 class="text-danger">Supprimer le Cours</h1>
+<hr />
+
+<p>Voulez-vous vraiment supprimer ce cours ?</p>
+
+<dl class="row">
+    <dt class="col-sm-3">Titre</dt>
+    <dd class="col-sm-9">@Model.Titre</dd>
+
+    <dt class="col-sm-3">Description</dt>
+    <dd class="col-sm-9">@Model.Description</dd>
+
+    <dt class="col-sm-3">Enseignant</dt>
+    <dd class="col-sm-9">@Model.Enseignant?.Nom @Model.Enseignant?.Prenom</dd>
+
+    <dt class="col-sm-3">PDF</dt>
+    <dd class="col-sm-9">
+        @if (!string.IsNullOrEmpty(Model.FichierPDF))
+        {
+            <a href="@Model.FichierPDF" target="_blank">Voir le PDF</a>
+        }
+        else
+        {
+            <span class="text-muted">Aucun PDF</span>
+        }
+    </dd>
+</dl>
+
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+    <input type="submit" value="Oui, supprimer" class="btn btn-danger" />
+    <a asp-action="Index" class="btn btn-secondary">Annuler</a>
+</form>

@@ -1,0 +1,113 @@
+﻿@model IEnumerable<Reorientationn.Models.Cours>
+
+@{
+    ViewData["Title"] = "Liste des Cours";
+    var role = Context.Session.GetString("UserRole");
+}
+
+<style>
+    .card-custom {
+        border-radius: 15px;
+        transition: 0.3s;
+    }
+
+        .card-custom:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+    .course-title {
+        color: #1e293b;
+    }
+</style>
+
+<h2 class="mb-4 fw-semibold">📚 Liste des Cours</h2>
+
+@if (role == "Enseignant")
+{
+    <div class="mb-4">
+        <a asp-action="Create" class="btn btn-dark btn-sm">
+            <i class="bi bi-plus-lg"></i> Nouveau
+        </a>
+    </div>
+}
+
+<div class="row g-4">
+
+    @foreach (var item in Model)
+    {
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-custom h-100 shadow-sm border-0">
+
+                <div class="card-body d-flex flex-column">
+
+                    <!-- Titre -->
+                    <h5 class="fw-bold mb-2 course-title">
+                        <i class="bi bi-book"></i> @item.Titre
+                    </h5>
+
+                    <!-- Description -->
+                    <p class="text-muted small flex-grow-1">
+                        @item.Description
+                    </p>
+
+                    <!-- Enseignant -->
+                    <p class="mb-3 small">
+                        <span class="text-muted">👨‍🏫 Enseignant :</span><br />
+                        <strong>@item.Enseignant?.Nom @item.Enseignant?.Prenom</strong>
+                    </p>
+
+                    <!-- ACTIONS -->
+                    <div class="mt-auto pt-2">
+
+                        <!-- LIGNE 1 : PDF -->
+                        @if (!string.IsNullOrEmpty(item.FichierPDF))
+                        {
+                            <div class="d-flex gap-2 mb-2">
+                                <a href="@item.FichierPDF" target="_blank"
+                                   class="btn btn-outline-primary btn-sm d-flex align-items-center gap-1">
+                                    <i class="bi bi-eye"></i> Voir
+                                </a>
+
+                                <a asp-action="TelechargerPDF" asp-route-id="@item.Id"
+                                   class="btn btn-outline-success btn-sm d-flex align-items-center gap-1">
+                                    <i class="bi bi-download"></i> Télécharger
+                                </a>
+                            </div>
+                        }
+                        else
+                        {
+                            <span class="text-muted small">Aucun fichier</span>
+                        }
+
+                        <!-- LIGNE 2 : ACTIONS CRUD -->
+                        <div class="d-flex gap-2">
+
+                            <a asp-action="Details" asp-route-id="@item.Id"
+                               class="btn btn-outline-secondary btn-sm d-flex align-items-center gap-1">
+                                <i class="bi bi-info-circle"></i> Détails
+                            </a>
+
+                            @if (role == "Enseignant")
+                            {
+                                <a asp-action="Edit" asp-route-id="@item.Id"
+                                   class="btn btn-outline-warning btn-sm d-flex align-items-center gap-1">
+                                    <i class="bi bi-pencil"></i> Modifier
+                                </a>
+
+                                <a asp-action="Delete" asp-route-id="@item.Id"
+                                   class="btn btn-outline-danger btn-sm d-flex align-items-center gap-1">
+                                    <i class="bi bi-trash"></i> Supprimer
+                                </a>
+                            }
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    }
+
+</div>

@@ -1,0 +1,39 @@
+﻿@model Reorientationn.Models.Parcours
+
+@{
+    ViewData["Title"] = "Détails du Parcours";
+    var role = Context.Session.GetString("UserRole");
+}
+
+<h1>Détails du Parcours</h1>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">Intitulé</dt>
+    <dd class="col-sm-9">@Model.Intitule</dd>
+
+    <dt class="col-sm-3">Description</dt>
+    <dd class="col-sm-9">@Model.Description</dd>
+
+    <dt class="col-sm-3">Cours associés</dt>
+    <dd class="col-sm-9">
+        @if (Model.CoursParcours != null && Model.CoursParcours.Any())
+        {
+            <ul class="list-group">
+                @foreach (var cp in Model.CoursParcours)
+                {
+                    <li class="list-group-item">@cp.Cours?.Titre</li>
+                }
+            </ul>
+        }
+        else
+        {
+            <span class="text-muted">Aucun cours associé</span>
+        }
+    </dd>
+</dl>
+@if (role == "Admin")
+{
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Modifier</a>
+}
+<a asp-action="Index" class="btn btn-secondary">Retour</a>

@@ -1,0 +1,69 @@
+﻿@model Reorientationn.Models.NoteMatiere
+
+@{
+    ViewData["Title"] = "Modifier la note";
+    var userRole = Context.Session.GetString("UserRole");
+}
+
+<h1>Modifier la note</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Edit" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="Id" />
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            @if (userRole == "Etudiant")
+            {
+                <div class="alert alert-info">
+                    <strong>Étudiant :</strong> @ViewBag.EtudiantNom<br />
+                    <strong>Type de Bac :</strong> @ViewBag.TypeBac
+                </div>
+                <input type="hidden" asp-for="EtudiantId" />
+            }
+            else
+            {
+                <div class="form-group mb-3">
+                    <label asp-for="EtudiantId" class="control-label">Étudiant</label>
+                    <select asp-for="EtudiantId" class="form-control" asp-items="ViewBag.EtudiantId">
+                        <option value="">-- Sélectionner un étudiant --</option>
+                    </select>
+                    <span asp-validation-for="EtudiantId" class="text-danger"></span>
+                </div>
+            }
+
+            <div class="form-group mb-3">
+                <label asp-for="NomMatiere" class="control-label">Matière</label>
+                <input asp-for="NomMatiere" class="form-control" readonly="@(userRole == "Etudiant")" />
+                <span asp-validation-for="NomMatiere" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Note" class="control-label">Note /20</label>
+                <input asp-for="Note" class="form-control" type="number" step="0.25" min="0" max="20" />
+                <span asp-validation-for="Note" class="text-danger"></span>
+                <small class="text-muted">Entrez une note entre 0 et 20</small>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Coefficient" class="control-label">Coefficient</label>
+                <input asp-for="Coefficient" class="form-control" type="number" step="0.5" min="0.5" />
+                <span asp-validation-for="Coefficient" class="text-danger"></span>
+                <small class="text-muted">Le coefficient détermine l'importance de la matière</small>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Enregistrer" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Annuler</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

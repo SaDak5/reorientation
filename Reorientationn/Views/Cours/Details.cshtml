@@ -1,0 +1,48 @@
+﻿@model Reorientationn.Models.Cours
+
+@{
+    ViewData["Title"] = "Détails du Cours";
+    var role = Context.Session.GetString("UserRole");
+}
+
+<h1>Détails du Cours</h1>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">Titre</dt>
+    <dd class="col-sm-9">@Model.Titre</dd>
+
+    <dt class="col-sm-3">Description</dt>
+    <dd class="col-sm-9">@Model.Description</dd>
+
+    <dt class="col-sm-3">Enseignant</dt>
+    <dd class="col-sm-9">@Model.Enseignant?.Nom @Model.Enseignant?.Prenom</dd>
+
+    <dt class="col-sm-3">PDF</dt>
+    <dd class="col-sm-9">
+        @if (!string.IsNullOrEmpty(Model.FichierPDF))
+        {
+            <a href="@Model.FichierPDF" target="_blank"
+               class="btn btn-sm btn-outline-danger">
+                📄 Voir le PDF
+            </a>
+            <a asp-action="TelechargerPDF" asp-route-id="@Model.Id"
+               class="btn btn-sm btn-outline-success">
+                ⬇️ Télécharger
+            </a>
+        }
+        else
+        {
+            <span class="text-muted">Aucun PDF</span>
+        }
+    </dd>
+
+    
+</dl>
+
+@* Bouton Modifier → Enseignant seulement *@
+@if (role == "Enseignant")
+{
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">✏️ Modifier</a>
+}
+<a asp-action="Index" class="btn btn-secondary">← Retour</a>
